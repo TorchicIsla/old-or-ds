@@ -1,0 +1,2 @@
+474467224 /home/runner/work/old-or-ds/old-or-ds/build/android/arm64/games/xd/libxdgame.so
+69048 /home/runner/work/old-or-ds/old-or-ds/build/android/arm64/games/xd/libmain.so
