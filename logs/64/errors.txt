@@ -1,0 +1,8 @@
+FAILED: [code=1] games/xd/libxdgame.so 
+ld.lld: error: undefined symbol: xd::daycare::Frame()
+ld.lld: error: undefined symbol: xd::daycare::Do(std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>> const&, bool, bool&, bool&)
+ld.lld: error: undefined symbol: xd::daycare::Json()
+ld.lld: error: undefined symbol: PortXD_MailDeliver
+ld.lld: error: undefined symbol: PortXD_GiftPokemonShiny
+ld.lld: error: undefined symbol: xd::pdamail::AppendTexts(std::__ndk1::vector<std::__ndk1::pair<unsigned int, std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>, std::__ndk1::allocator<std::__ndk1::pair<unsigned int, std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>>>>&)
+clang++: error: linker command failed with exit code 1 (use -v to see invocation)
