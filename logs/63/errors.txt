@@ -1,0 +1,3 @@
+FAILED: [code=1] games/xd/CMakeFiles/xd.dir/src/widescreen.cpp.o 
+/home/runner/work/old-or-ds/old-or-ds/games/xd/src/widescreen.cpp:230:5: error: redefinition of 'sStretch' with a different type: 'int' vs 'const Stretch *'
+/home/runner/work/old-or-ds/old-or-ds/games/xd/src/widescreen.cpp:817:14: error: incompatible integer to pointer conversion assigning to 'const Stretch *' from 'const int'
