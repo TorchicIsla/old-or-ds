@@ -2,6 +2,19 @@
 
 The version is in `DS_VERSION`. Each push to `dual-screen` builds that version; its section below becomes the release notes on GitHub. Raise the version for a new release; a rebuild of the same version replaces that release's APK.
 
+## v0.5.8.1
+### Changed
+- **Brought up to the PC port's 0.9.0** (from 0.8.13). What it brings to the Thor:
+  - Online rooms for up to 4 or 8 people, with their own rules and shareable setups; the online and team pages are drawn as the game's own windows.
+  - Battles on one device: two players at one game with two controllers.
+  - Auto save (an option, off by default): the game saves by itself at a quiet moment, on reaching a new place, after a catch or every few minutes.
+  - Change looks (model sources and per-Pokémon picks) in the middle of a playthrough.
+  - New key items with the Gen 5-7 Pokémon: the Reveal Glass and the Rotom Catalog.
+  - The port's own screens look like the game's, with sharper text.
+  - Mods say when they may be switched, and the optional mods (Pokémon Follow, Co-op: Player 2, Battle Tower, Safari Zone, More Player Models) are separate downloads.
+  - Fixes: the stutter on the first start after an update, a freeze when paused while a battle loaded, more memory for big double battles with Gen 4-7 Pokémon, trapping moves with the Gen 5-7 pack, a battle-start freeze on Pokémon without a picture (Unown), Gen 4-7 abilities on Pokémon XG.
+  - Built from the newest game source (decompilation of 2026-12-07).
+
 ## v0.5.8
 ### New
 - **A new look for the companion:** brushed-metal panels on a hex background, and a rail down the left side with every page (Home, Party, Dex, Purify, Day Care, Map, Trade, Rewards, Tips). The settings gear is on every page.
